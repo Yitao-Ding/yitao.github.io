@@ -748,6 +748,57 @@
       flex-shrink: 0;
     }
 
+    .capability-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .capability-name {
+      color: var(--text);
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .capability-gear {
+      color: var(--accent);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .capability-desc {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
+    }
+
+    .equipment-footnote {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      line-height: 1.7;
+    }
+
+    .equipment-footnote-label {
+      color: var(--text-dim);
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 0.68rem;
+      margin-right: 12px;
+    }
+
     /* ─── CONTACT ─── */
     #contact {
       background: var(--surface);
@@ -881,7 +932,7 @@
     <ul class="nav-links">
       <li><a href="#works">Works</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#equipment">Gear</a></li>
+      <li><a href="#equipment">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -973,89 +1024,69 @@
     </div>
   </section>
 
-  <!-- EQUIPMENT -->
+  <!-- CAPABILITIES -->
   <section id="equipment">
     <div class="equipment-header">
-      <p class="section-label">Gear</p>
-      <h2>Equipment</h2>
+      <p class="section-label">Capabilities</p>
+      <h2>What I Can Do</h2>
       <p class="equipment-sub">
-        ダンスの一瞬を逃さない動体性能と、肌・衣装・空気感まで再現するカラーサイエンス。<br>
-        Sony / Canon の2系統を案件特性に合わせて使い分けています。
+        ダンサー・アーティスト撮影に必要な技術と機材を、案件に合わせて柔軟に組み合わせます。<br>
+        撮影から仕上げのカラーグレーディングまで、ワンストップで対応可能です。
       </p>
     </div>
 
     <div class="equipment-grid">
 
       <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">01</span> Cinema / Camera</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">Sony</span>FX30 — 4K 120fps Super 35mm シネマカメラ</li>
-          <li><span class="equipment-brand">Canon</span>EOS R5 — 8K RAW / 高解像度フルサイズ</li>
-        </ul>
+        <p class="equipment-cat-label"><span class="equipment-cat-num">01</span> Cinematic Video</p>
+        <div class="capability-title">
+          <span class="capability-name">高品質な映像制作</span>
+          <span class="capability-gear">Sony FX30</span>
+        </div>
+        <p class="capability-desc">
+          4K / 120fps スローモーションに対応したシネマカメラで、動きの激しいダンスもブレずに、映画のような質感で記録します。MV・パフォーマンス映像に最適。
+        </p>
       </div>
 
       <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">02</span> Lens</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">Sony</span>FE 24-70mm F2.8 GM II</li>
-          <li><span class="equipment-brand">Sony</span>FE 70-200mm F2.8 GM II</li>
-          <li><span class="equipment-brand">Sony</span>FE 35mm F1.4 GM</li>
-          <li><span class="equipment-brand">Canon</span>RF 24-70mm F2.8L IS USM</li>
-          <li><span class="equipment-brand">Canon</span>RF 85mm F1.2L USM</li>
-        </ul>
+        <p class="equipment-cat-label"><span class="equipment-cat-num">02</span> Artist Portrait</p>
+        <div class="capability-title">
+          <span class="capability-name">アーティスト写真 / ポートレート</span>
+          <span class="capability-gear">Canon EOS R5</span>
+        </div>
+        <p class="capability-desc">
+          高解像度フルサイズセンサーで、肌・衣装・空気感まで繊細に表現。アーティスト写真、ジャケット写真、宣材写真までスタジオ/屋外問わず対応します。
+        </p>
       </div>
 
       <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">03</span> Stabilizer</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">DJI</span>RS 5 — プロ仕様3軸ジンバル</li>
-          <li><span class="equipment-brand">SmallRig</span>カメラケージ / フォローフォーカス</li>
-        </ul>
+        <p class="equipment-cat-label"><span class="equipment-cat-num">03</span> Aerial &amp; Location</p>
+        <div class="capability-title">
+          <span class="capability-name">空撮 / ロケーション撮影</span>
+          <span class="capability-gear">DJI Mini 4 Pro</span>
+        </div>
+        <p class="capability-desc">
+          俯瞰からのダイナミックな視点で、映像にスケール感と奥行きを加えます。国内規制に準拠した運用で、屋外ロケでも安心してお任せください。
+        </p>
       </div>
 
       <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">04</span> Audio</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">RØDE</span>Wireless GO II — デュアルチャンネル</li>
-          <li><span class="equipment-brand">RØDE</span>VideoMic NTG</li>
-        </ul>
-      </div>
-
-      <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">05</span> Lighting</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">Aputure</span>Amaran 200x S — Bi-Color LED</li>
-          <li><span class="equipment-brand">Godox</span>SL-60W — コンスタント照明</li>
-          <li><span class="equipment-brand">Aputure</span>MC RGBWW — オンセット小型LED</li>
-        </ul>
-      </div>
-
-      <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">06</span> Drone</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">DJI</span>Mini 4 Pro — 4K HDR / 国内規制対応</li>
-        </ul>
-      </div>
-
-      <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">07</span> Storage / Workstation</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">Apple</span>MacBook Pro M3 Max</li>
-          <li><span class="equipment-brand">SanDisk</span>CFexpress Type B / SDXC V90</li>
-          <li><span class="equipment-brand">LaCie</span>Rugged SSD Pro — 現場バックアップ</li>
-        </ul>
-      </div>
-
-      <div class="equipment-category">
-        <p class="equipment-cat-label"><span class="equipment-cat-num">08</span> Editing / Color</p>
-        <ul class="equipment-list">
-          <li><span class="equipment-brand">DaVinci</span>Resolve Studio — グレーディング主軸</li>
-          <li><span class="equipment-brand">Adobe</span>Premiere Pro / After Effects</li>
-          <li><span class="equipment-brand">Adobe</span>Lightroom / Photoshop</li>
-        </ul>
+        <p class="equipment-cat-label"><span class="equipment-cat-num">04</span> Color Grading</p>
+        <div class="capability-title">
+          <span class="capability-name">カラーグレーディング</span>
+          <span class="capability-gear">DaVinci Resolve</span>
+        </div>
+        <p class="capability-desc">
+          映像の世界観を決めるのは色。ダンサー・アーティストのエネルギーや雰囲気を、細部までこだわった色彩設計で画面に焼き付けます。
+        </p>
       </div>
 
     </div>
+
+    <p class="equipment-footnote">
+      <span class="equipment-footnote-label">Also</span>
+      純正レンズ各種 / LED照明 / 3軸ジンバル など、案件に応じて機材を組み合わせて運用しています。詳しい構成についてはお気軽にお問い合わせください。
+    </p>
   </section>
 
   <!-- CONTACT -->
